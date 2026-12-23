@@ -1,0 +1,13 @@
+name = "Colder Primal Winter"
+filename = "primalwinter-1.21.1-6.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4fWrkEYH/versions/57pTyjHX/primalwinter-1.21.1-6.1.2.jar"
+hash-format = "sha512"
+hash = "ecbfe02b2bbf773b1841efeece92366e14a5b5e1bcd3ef74a6de02457651e3a9af1e564142ff546b37aa32d665e4d7eb3b5775a32e2581f6a0ce8027a3d05d24"
+
+[update]
+[update.modrinth]
+mod-id = "4fWrkEYH"
+version = "57pTyjHX"
