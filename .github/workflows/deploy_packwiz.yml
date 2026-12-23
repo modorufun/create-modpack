@@ -2,7 +2,7 @@ name: Deploy packwiz
 
 on:
   push:
-    branches: ["dev", "staging", "release", "newyear", "newyear/release"]
+    branches: ["dev", "staging", "release", "newyear", "newyear-release"]
   workflow_dispatch:
 
 jobs:
