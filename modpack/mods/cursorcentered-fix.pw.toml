@@ -1,13 +1,13 @@
 name = "CursorCentered Fix"
-filename = "cursorcenteredfix-1.4.1-neoforge+1.20.5-26.2.jar"
+filename = "cursorcenteredfix-1.4.2-neoforge+1.20.5-26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/3Vf97jLY/versions/H7TUpa5v/cursorcenteredfix-1.4.1-neoforge%2B1.20.5-26.2.jar"
+url = "https://cdn.modrinth.com/data/3Vf97jLY/versions/ge71lYBW/cursorcenteredfix-1.4.2-neoforge%2B1.20.5-26.2.jar"
 hash-format = "sha512"
-hash = "a44bc53cb5af093a4575b7d24d4489ce33673846598fac9e0621194bdae1638eeafee3887e43e2bc880a74cd3f801bc1bc0c23def200a122c3bac4a87d7f17b3"
+hash = "572739b27cbb6ba516971304214940ba639088fa5e7044a28a6c32e750f658ed4ab6474a000fc925f426b58a1e2eca5e22808fcdfac762293a9b2815ef542a66"
 
 [update]
 [update.modrinth]
 mod-id = "3Vf97jLY"
-version = "H7TUpa5v"
+version = "ge71lYBW"
